@@ -37,6 +37,12 @@ Run the automation script:
 
 npm run automate
 
+## Live Website
+
+The completed project is deployed and available at:
+
+https://dennisjr-filipino-food-store.onrender.com
+
 ## Student Work Disclaimer
 
 This project is student work created for demonstration of web development skills only.
